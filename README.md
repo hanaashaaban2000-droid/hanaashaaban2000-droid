@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi 👋, I'm Hanaa Shaaban
 
-<!--
-**hanaashaaban2000-droid/hanaashaaban2000-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Frontend Developer (React)
 
-Here are some ideas to get you started:
+🌱 Currently learning Backend Development (Node.js)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 I build responsive and modern web applications
+
+## 🧰 Tech Stack
+- React
+- JavaScript
+- HTML & CSS
+- Bootstrap
+
+## 📌 Projects
+- Portfolio Website
+- Dental Clinic Project
+
+## 📫 Contact
+- GitHub: https://github.com/hanaashaaban2000-droid
+- LinkedIn: (حطي اللينك هنا)
+
+✨ Always learning, always improvin
