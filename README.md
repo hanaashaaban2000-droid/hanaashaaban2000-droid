@@ -18,6 +18,6 @@
 
 ## 📫 Contact
 - GitHub: https://github.com/hanaashaaban2000-droid
-- LinkedIn: (حطي اللينك هنا)
+- LinkedIn: https://www.linkedin.com/in/hanaa-shaaban-b4298233a
 
 ✨ Always learning, always improvin
